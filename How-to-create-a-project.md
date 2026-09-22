@@ -11,4 +11,4 @@ Alright so there is pretty much only one way to make a project (Unless you're re
 
 [Next](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project)
 
-[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/Zeyrixon%20Documentation)
+[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/)
