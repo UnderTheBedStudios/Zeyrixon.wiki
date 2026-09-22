@@ -9,6 +9,6 @@ Alright so there is pretty much only one way to make a project (Unless you're re
 - Then you click `Okay` and that will create your project :D
 
 
-[[Next](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project.md)](<How to open a project.md>)
+[Next](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project)
 
-[[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/Zeyrixon%20Documentation.md)](<Zeyrixon Documentation.md>)
+[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/Zeyrixon%20Documentation)
