@@ -12,4 +12,4 @@ Alright, so in order to open a project, you need to do these steps.
 
 [Previous](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20create%20a%20project)
 
-[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/Zeyrixon%20Documentation)
+[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/)
