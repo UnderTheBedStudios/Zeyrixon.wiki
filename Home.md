@@ -2,4 +2,4 @@ Yeah, you heard me correctly, this is just a bunch of Zeyrixon Documentation, do
 
 1. [How to create a project](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20create%20a%20project)
 2. [How to open a project](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project)
-3.
+3. [How to add an Entity into a World](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20add%20an%20Entity%20into%20a%20World)
