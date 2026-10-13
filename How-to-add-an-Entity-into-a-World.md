@@ -4,3 +4,7 @@
 4. Click on the `Add Entity` button
 
 There you have it, you have an entity in your world!
+
+[Prev](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project)
+
+[Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/)
