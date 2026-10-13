@@ -11,6 +11,7 @@ Alright, so in order to open a project, you need to do these steps.
 
 
 [Previous](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20create%20a%20project)
+
 [Next](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20add%20an%20Entity%20into%20a%20World)
 
 [Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/)
