@@ -5,6 +5,8 @@
 
 There you have it, you have an entity in your world!
 
+[Next](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/Adding%20Components)
+
 [Previous](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/How%20to%20open%20a%20project)
 
 [Back To Main](https://github.com/UnderTheBedStudios/Zeyrixon/wiki/)
